@@ -17,6 +17,8 @@ fi
 bash pandoc.sh
 bash install-cran.sh
 bash bioc.sh
+bash rproject_sys.sh
 bash rproject.sh
+bash install-github.sh
 bash check.sh
 bash post.sh
