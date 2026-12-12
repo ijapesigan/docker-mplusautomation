@@ -76,7 +76,7 @@ if [ "$PANDOC_VERSION" != "$INSTALLED_PANDOC_VERSION" ]; then
     rm -fr /opt/pandoc/templates
     mkdir -p /opt/pandoc/templates
     tar xvf pandoc-templates.tar.gz
-    cp -r pandoc-templates*/* /opt/pandoc/templates && rm -rf pandoc-templates*
+    cp -R pandoc-templates*/* /opt/pandoc/templates && rm -rf pandoc-templates*
     rm -fr /root/.pandoc
     mkdir /root/.pandoc && ln -s /opt/pandoc/templates /root/.pandoc/templates
 fi
